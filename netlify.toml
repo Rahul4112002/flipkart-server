@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/server.html"
+  to = "/"
+  status = 301
